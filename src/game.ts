@@ -173,7 +173,7 @@ export function createHoarderGame(canvas: HTMLCanvasElement,onChange:(snapshot:G
   const nx=player.x+dx,ny=player.y+dy;
   const blocked=location==="town"?townWalls:location==="forest"?forestWalls:mineWalls;
   const npc=location==="town"?MARA:location==="forest"?RANGER:null;
-  if(nx<1||nx>=COLS-1||ny<1||ny>=ROWS-1||blocked.has(`${nx},${ny}`)||(npc&&nx===npc.x&&ny===npc.y)||(location==="mine"&&ores.some(o=>o.x===nx&&o.y===ny))){
+  if(nx<1||nx>=COLS-1||ny<1||ny>=ROWS-1||blocked.has(`${nx},${ny}`)||(npc&&nx===npc.x&&ny===npc.y)||(location==="mine"&&ores.some(o=>o.x===nx&&o.y===ny))||(location==="forest"&&blooms.some(p=>p.x===nx&&p.y===ny))){
    message="That way is blocked. Try another path.";publish();return;
   }
   player={x:nx,y:ny};
