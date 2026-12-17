@@ -111,7 +111,6 @@ export function createHoarderGame(
   }
 
   function drawMine() {
-    k.background = [30, 57, 40];
     for (let y = 0; y < ROWS; y++) for (let x = 0; x < COLS; x++) {
       const shade: [number, number, number] = (x + y) % 2 === 0 ? [119, 164, 111] : [108, 153, 101];
       k.add([k.rect(TILE, TILE), k.pos(x * TILE, y * TILE), k.color(...shade), k.outline(1, [83, 125, 83])]);
