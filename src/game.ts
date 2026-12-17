@@ -37,11 +37,11 @@ for(let y=0;y<ROWS;y++){mineWalls.add(`0,${y}`);mineWalls.add(`${COLS-1},${y}`);
 const townWalls = new Set<string>();
 for(let x=0;x<COLS;x++){townWalls.add(`${x},0`);townWalls.add(`${x},${ROWS-1}`);}
 for(let y=0;y<ROWS;y++){townWalls.add(`0,${y}`);townWalls.add(`${COLS-1},${y}`);}
-[[2,2],[3,2],[4,2],[2,3],[4,3],[2,4],[3,4],[4,4],[13,2],[14,2],[15,2],[13,3],[15,3],[13,4],[14,4],[15,4],[2,8],[2,9],[3,9],[14,8],[15,8],[15,9],[5,2],[6,2],[11,2],[12,2],[5,10],[6,10],[11,10],[12,10]].forEach(([x,y])=>townWalls.add(`${x},${y}`));
+[[2,2],[3,2],[4,2],[2,3],[4,3],[2,4],[3,4],[4,4],[13,2],[14,2],[15,2],[13,3],[15,3],[13,4],[14,4],[15,4],[2,8],[2,9],[3,9],[14,8],[15,8],[15,9],[5,2],[6,2],[11,2],[12,2],[5,10],[6,10],[11,10],[12,10]].forEach(([x,y])=>townWalls.add(`${x},${y}`));\n[[5,5],[12,5],[4,10],[13,10],[10,3]].forEach(([x,y])=>townWalls.add(`${x},${y}`));
 const forestWalls = new Set<string>();
 for(let x=0;x<COLS;x++){forestWalls.add(`${x},0`);forestWalls.add(`${x},${ROWS-1}`);}
 for(let y=0;y<ROWS;y++){forestWalls.add(`0,${y}`);forestWalls.add(`${COLS-1},${y}`);}
-[[2,2],[3,2],[2,3],[5,2],[6,2],[14,2],[15,2],[15,3],[3,8],[4,8],[14,8],[15,8],[5,10],[6,10],[11,10],[12,10]].forEach(([x,y])=>forestWalls.add(`${x},${y}`));
+[[2,2],[3,2],[2,3],[5,2],[6,2],[14,2],[15,2],[15,3],[3,8],[4,8],[14,8],[15,8],[5,10],[6,10],[11,10],[12,10]].forEach(([x,y])=>forestWalls.add(`${x},${y}`));\n[[3,4],[15,4],[16,6],[4,10],[14,9],[16,10],[11,2],[6,9]].forEach(([x,y])=>forestWalls.add(`${x},${y}`));
 const MARA={x:8,y:5}, RANGER={x:8,y:4};
 const TOWN_MINE_GATE={x:8,y:11}, TOWN_FOREST_GATE={x:8,y:1}, MINE_EXIT={x:16,y:10};
 const FOREST_GATE={x:8,y:11}, FOREST_BLOOMS=[{x:4,y:4},{x:13,y:5},{x:9,y:8},{x:5,y:7},{x:12,y:9}];
