@@ -13,7 +13,7 @@ export type GameSnapshot = {
 export type GameSave = {
   player: { x: number; y: number }; ores: OreNode[]; inventory: Record<OreId, number>;
   level: number; xp: number; location?: Location; questStatus?: QuestStatus; questProgress?: number;
-  forestQuestStatus?: QuestStatus; forestQuestProgress?: number;
+  forestQuestStatus?: QuestStatus; forestQuestProgress?: number; blooms?: { x: number; y: number }[];
 };
 
 const TILE = 32, COLS = 18, ROWS = 13, W = COLS * TILE, H = ROWS * TILE;
