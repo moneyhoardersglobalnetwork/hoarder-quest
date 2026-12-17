@@ -4,12 +4,14 @@ A retro Game Boy-inspired crypto-mining RPG prototype from MHGN Hoarder Labs.
 
 ## Current prototype
 
-- Kaboom-powered 8-bit tile map.
+- Kaboom-powered 8-bit tile map with two explorable areas: Hoarder Valley and Hoarderville.
 - Four-direction grid movement (arrow keys or WASD).
-- Adjacent mining (Space, Enter, M, or the MINE button).
+- Walk from the mine into Hoarderville and return through the southern town gate.
+- Meet Mara, the Hoarderville Guild guide, and interact with her using **E** or the TALK button.
+- First Guild quest: mine any two ore deposits, return to Mara, and claim a 40 XP bonus.
 - Six collectible in-game mineral types: BTC, ETH, LTC, POL, LINK, and BOP.
 - Ore durability, mining XP, level progression, and a basic inventory.
-- Full local save/load for player position, remaining deposits, inventory, level, and XP.
+- Local save/load includes player location, remaining deposits, inventory, level, XP, and Guild quest progress.
 - Wallet-free gameplay; real BOP claims are deliberately not enabled.
 
 **Important:** In-game ore is fictional gameplay inventory. Collecting BOP Ore does not mint, transfer, or guarantee real BOP tokens. Real-token rewards will require a separately designed, server-verified reward system and audited contract.
@@ -39,12 +41,10 @@ npm run preview
 
 - Move: Arrow keys or WASD.
 - Mine adjacent deposit: Space, Enter, or M.
-- Mobile: use the on-screen directional pad and MINE button.
+- Talk to Mara while beside her: E or the TALK button.
+- Mobile: use the on-screen directional pad and action button.
+- Enter Hoarderville by walking onto the TOWN marker in Hoarder Valley; return through the southern gate.
 
-## Planned next work
+## Next milestone
 
-1. Persist and restore the complete world state (position, depleted deposits, inventory, level).
-2. Add dedicated sprite sheets, tile maps, sound effects, and character animations.
-3. Add Hoarder Town, NPC dialogue, quests, equipment shop, and upgrade progression.
-4. Add account-based cloud saves without requiring a wallet.
-5. Design the optional BOP reward service, anti-cheat checks, claim flow, and contract independently.
+Hoarderville and the first Guild quest are the current prototype milestone. Further game development is intentionally paused here for the next game prototype.
